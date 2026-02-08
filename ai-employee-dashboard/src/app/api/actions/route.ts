@@ -6,7 +6,7 @@ import { promisify } from 'util';
 
 const execAsync = promisify(exec);
 
-const PROJECT_ROOT = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee';
+const PROJECT_ROOT = process.env.PROJECT_ROOT || path.join(process.cwd(), '..');
 const VAULT_PATH = path.join(PROJECT_ROOT, 'AI_Employee_Vault');
 
 // Email templates for different scenarios

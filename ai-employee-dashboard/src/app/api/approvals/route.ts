@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 
-const VAULT_PATH = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee/AI_Employee_Vault';
+const VAULT_PATH = process.env.VAULT_PATH || path.join(process.cwd(), '..', 'AI_Employee_Vault');
 const PENDING_DIR = path.join(VAULT_PATH, 'Pending_Approval');
 const APPROVED_DIR = path.join(VAULT_PATH, 'Approved');
 const REJECTED_DIR = path.join(VAULT_PATH, 'Rejected');

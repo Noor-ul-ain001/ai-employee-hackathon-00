@@ -6,7 +6,7 @@ import path from 'path';
 
 const execAsync = promisify(exec);
 
-const PROJECT_ROOT = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee';
+const PROJECT_ROOT = process.env.PROJECT_ROOT || path.join(process.cwd(), '..');
 const STATUS_FILE = path.join(PROJECT_ROOT, '.orchestrator_status.json');
 const PID_FILE = path.join(PROJECT_ROOT, '.orchestrator.pid');
 

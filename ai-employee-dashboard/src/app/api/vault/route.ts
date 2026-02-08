@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 
-const VAULT_PATH = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee/AI_Employee_Vault';
+const VAULT_PATH = process.env.VAULT_PATH || path.join(process.cwd(), '..', 'AI_Employee_Vault');
 
 function parseMarkdownFrontmatter(content: string) {
   const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);

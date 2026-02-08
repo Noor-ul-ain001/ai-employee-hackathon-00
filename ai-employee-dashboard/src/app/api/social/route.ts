@@ -4,7 +4,7 @@ import path from 'path';
 import { config } from 'dotenv';
 
 // Load environment variables from main project
-const PROJECT_ROOT = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee';
+const PROJECT_ROOT = process.env.PROJECT_ROOT || path.join(process.cwd(), '..');
 config({ path: path.join(PROJECT_ROOT, '.env') });
 
 const VAULT_PATH = path.join(PROJECT_ROOT, 'AI_Employee_Vault');

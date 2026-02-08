@@ -135,7 +135,7 @@ function extractTitle(filename: string, frontMatter: FrontMatter): string {
 }
 
 // Vault path configuration
-const VAULT_PATH = process.env.VAULT_PATH || 'C:/Users/E/Desktop/hackathons-projects/AI_Employee/AI_Employee_Vault';
+const VAULT_PATH = process.env.VAULT_PATH || path.join(process.cwd(), '..', 'AI_Employee_Vault');
 
 // Function to scan vault for calendar-worthy events
 async function getEventsFromVault(): Promise<CalendarEvent[]> {

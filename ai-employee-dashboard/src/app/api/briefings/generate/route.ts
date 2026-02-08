@@ -6,8 +6,8 @@ import path from 'path';
 
 const execAsync = promisify(exec);
 
-const VAULT_PATH = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee/AI_Employee_Vault';
-const PROJECT_PATH = 'C:/Users/E/Desktop/hackathons-projects/AI_Employee';
+const VAULT_PATH = process.env.VAULT_PATH || path.join(process.cwd(), '..', 'AI_Employee_Vault');
+const PROJECT_PATH = process.env.PROJECT_ROOT || path.join(process.cwd(), '..');
 
 interface GenerateRequest {
   lookbackDays?: number;
