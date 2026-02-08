@@ -1,0 +1,26 @@
+{
+  "name": "social-media-mcp-server",
+  "version": "1.0.0",
+  "description": "Social Media MCP server for AI Employee - Facebook, Instagram, Twitter/X integration",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "mcp",
+    "facebook",
+    "instagram",
+    "twitter",
+    "x",
+    "social-media",
+    "ai-employee"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "twitter-api-v2": "^1.15.0"
+  }
+}

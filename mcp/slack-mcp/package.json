@@ -1,0 +1,19 @@
+{
+  "name": "slack-mcp",
+  "version": "1.0.0",
+  "description": "Slack MCP server for sending and reading Slack messages",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@slack/web-api": "^7.0.0",
+    "express": "^4.18.0",
+    "dotenv": "^16.0.0"
+  },
+  "keywords": ["mcp", "slack", "messaging", "communication"],
+  "author": "AI Employee",
+  "license": "MIT"
+}
